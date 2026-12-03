@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Flood Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2>🌊 FloodWatch</h2>
+        <p class="small">KARNATAKA MONITORING</p>
+
+        <nav>
+            <a class="active" href="#overview">Overview</a>
+            <a href="#flood">Flood Analysis</a>
+            <a href="#rainfall">Rainfall</a>
+            <a href="#vegetation">Vegetation</a>
+            <a href="#comparison">Before / After</a>
+            <a href="#about">About Project</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span>Satellite-based monitoring</span>
+            <small>Academic Project · 2026</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">DISASTER MONITORING SYSTEM</p>
+                <h1>Karnataka Flood Monitoring</h1>
+                <p class="subtitle">Satellite-based flood analysis of Kodagu district</p>
+            </div>
+            <div class="status">● PROJECT DASHBOARD</div>
+        </header>
+
+        <section id="overview">
+            <h2>Overview</h2>
+            <p class="section-desc">
+                An interactive platform for exploring satellite-based flood,
+                rainfall and vegetation information.
+            </p>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <span>STUDY AREA</span>
+                    <h2>Kodagu</h2>
+                    <p>Karnataka, India</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>FLOOD EVENT</span>
+                    <h2>August 2018</h2>
+                    <p>Historical analysis</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>ESTIMATED FLOOD AREA</span>
+                    <h2>2.55 km²</h2>
+                    <p>Preliminary estimate</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>DATA SOURCE</span>
+                    <h2>Sentinel-1</h2>
+                    <p>Synthetic Aperture Radar</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="flood" class="content-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Flood Analysis</h2>
+                    <p>Explore the potential flood-affected areas.</p>
+                </div>
+                <span class="tag">SATELLITE DATA</span>
+            </div>
+
+            
+<div class="live-map">
+    <iframe
+        src="https://kadimaniswapna.users.earthengine.app/view/karnataka-flood-monitoring-application"
+        title="Karnataka Flood Monitoring"
+        allowfullscreen>
+    </iframe>
+    <a
+    href="https://kadimaniswapna.users.earthengine.app/view/karnataka-flood-monitoring-application"
+    target="_blank"
+    class="mobile-map-link">
+    Open Full Interactive Map
+</a>
+</div> 
+        </section>
+
+        <section id="rainfall" class="content-section">
+            <h2>Rainfall Analysis</h2>
+            <p class="section-desc">CHIRPS rainfall data for the study period.</p>
+            <div class="stats">
+    <div class="stat-card">
+        <span>MINIMUM RAINFALL</span>
+        <h2>155.92 mm</h2>
+        <p>August 2018</p>
+    </div>
+
+    <div class="stat-card">
+        <span>MAXIMUM RAINFALL</span>
+        <h2>923.19 mm</h2>
+        <p>August 2018</p>
+    </div>
+</div>
+        </section>
+
+        <section id="vegetation" class="content-section">
+            <h2>Vegetation Analysis</h2>
+            <p class="section-desc">
+                NDVI helps explore vegetation conditions across the study area.
+            </p>
+            
+<div class="live-map">
+    <iframe
+        src="https://kadimaniswapna.users.earthengine.app/view/karnataka-flood-monitoring-application"
+        title="Vegetation Analysis - NDVI"
+        allowfullscreen>
+    </iframe>
+</div>
+
+<p class="note">
+    NDVI changes alone do not establish that flooding caused vegetation changes.
+</p>
+
+        </section>
+
+        
+<section id="comparison" class="content-section">
+    <h2>Before / After Comparison</h2>
+    <p class="section-desc">
+        Compare satellite observations before and after the August 2018 flood event in Kodagu.
+    </p>
+
+    <div class="comparison">
+        <div class="compare-card">
+            <span>BEFORE FLOOD</span>
+            <h3>July 2018</h3>
+            <p>Pre-event Sentinel-1 satellite observations.</p>
+        </div>
+
+        <div class="compare-card">
+            <span>AFTER FLOOD</span>
+            <h3>August 2018</h3>
+            <p>Post-event Sentinel-1 satellite observations.</p>
+        </div>
+    </div>
+
+    <a
+        href="https://kadimaniswapna.users.earthengine.app/view/karnataka-flood-monitoring-application"
+        target="_blank"
+        class="compare-button">
+        Open Interactive Before / After Comparison
+    </a>
+</section>
+
+        
+<section id="about" class="content-section">
+    <h2>About the Project</h2>
+
+    <div class="info-card">
+        <h3>Karnataka Flood Monitoring Application</h3>
+
+        <p>
+            The Karnataka Flood Monitoring Application is a satellite-based
+            project developed using Google Earth Engine to study the
+            historical flood event of August 2018 in Kodagu district,
+            Karnataka.
+        </p>
+
+        <p>
+            The application uses Sentinel-1 satellite data to identify
+            potential flood-affected areas. It also explores rainfall
+            patterns using CHIRPS data and vegetation changes through
+            NDVI analysis.
+        </p>
+
+        <p>
+            The main objective is to demonstrate how remote sensing and
+            geospatial technology can support flood assessment and
+            environmental monitoring.
+        </p>
+    </div>
+</section>
+
+
+        
+<footer>
+    <p>Karnataka Flood Monitoring Application</p>
+    <span>Academic Project | Developed using Google Earth Engine</span>
+    <span>© 2026 | Educational and Research Purpose</span>
+</footer>
